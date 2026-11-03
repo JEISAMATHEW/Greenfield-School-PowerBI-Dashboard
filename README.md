@@ -137,7 +137,12 @@ Greenfield-School-PowerBI-Dashboard/
 └── README.md
 ```
 
----
+## 🖼️ Screenshots
+
+**Overview**
+
+![Greenfield_School_Dashboard](Greenfield_School_Dashboard.png)
+
 
 ### 📌 Project Deliverables
 
@@ -145,8 +150,3 @@ Greenfield-School-PowerBI-Dashboard/
 - Dashboard screenshot and video walkthrough
 - Documentation page listing every formula built, with a one-line explanation of what it does
 
----
-
-### 🔗 Connect
-
-[Jeisa Mathew LinkedIn](https://www.linkedin.com/in/jeisamathew/) • [GitHub](https://github.com/JEISAMATHEW)
