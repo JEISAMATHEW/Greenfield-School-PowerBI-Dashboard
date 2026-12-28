@@ -132,7 +132,6 @@ Greenfield-School-PowerBI-Dashboard/
 ├── JeisaMathew_PowerBI_Greenfield_Assignment.pbix
 ├── Greenfield_School_Dataset.xlsx
 ├── Greenfield_School_Dashboard.png
-├── Greenfield_School_Dashboard.mp4
 ├── Power_BI_Data_Modeling_Assignment.docx
 └── README.md
 ```
